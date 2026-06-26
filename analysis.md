@@ -91,3 +91,115 @@ preferred:
   3. AWS 보안·로깅·큐잉 + CI/CD 일괄 구축 (AWS CDK IaC 경험)
   4. SOC·ISMS 대응 보안 컴플라이언스 아키텍처 (DLP·GeoIP·감사로그 경험)
   5. 미팅 기반 DB 구조 공유 → 범위/일정 협의 + 월 단위 유지보수 지속 파트너십
+
+## 6. 최종 산출물 (8단계 출력 전문)
+
+### 6-1. 제안서 사이트 URL
+```
+https://proposal-router.claude-ai-b27.workers.dev/proposal-b2b-sensor-data-api-admin/
+```
+
+### 6-2. 지원 금액 (복사용)
+```
+1,530만원
+```
+> VAT 별도 (클라이언트 상한 1,800만원의 85%)
+
+### 6-3. 지원 기간 (복사용)
+```
+60일
+```
+
+### 6-4. 클라이언트 질문 답변
+> 별도 사전검증 질문 항목 없음 — 해당 없음
+
+### 6-5. 지원 내용 (전체 텍스트)
+
+안녕하세요, B2B 센서 데이터 상용 API 서버 및 관리자 웹 구축 프로젝트에 지원합니다.
+
+본 프로젝트에 대한 상세 제안서(견적서, 공수계산서, PRD, 일정, 포트폴리오)를 별도 페이지로 준비하였습니다. 아래 링크에서 확인해 주시면 감사하겠습니다.
+▶ 제안서 상세 페이지: https://proposal-router.claude-ai-b27.workers.dev/proposal-b2b-sensor-data-api-admin/
+▶ 위시켓 포트폴리오: https://www.wishket.com/partners/p/blueverse1/
+
+---
+
+<프로젝트 진행 제안>
+
+■ 프로젝트 분석
+화려한 디자인보다 데이터 무결성·보안·장애 추적성이 핵심인 프로젝트로 이해하였습니다. 수집 중인 센서 데이터를 B2B 대상으로 안정적으로 제공하는 상용 API 서버와 운영용 관리자 웹, 그리고 보안·로깅·큐잉을 갖춘 AWS 인프라 및 CI/CD 파이프라인을 견고하게 설계·구축하는 것을 목표로 합니다. 미팅 시 공유해 주실 DB 구조를 토대로 API 규격과 개발 범위, 일정을 함께 확정하겠습니다.
+
+■ 작업 일정
+
+[Phase 1: 설계] Day 1–14 (2주)
+- 공유받은 DB 구조·샘플 데이터 분석, API 규격서(Swagger) 작성, 데이터 모델/ERD 설계, AWS 인프라(보안/로깅/큐잉) 아키텍처 확정
+
+[Phase 2: 핵심 개발] Day 15–35 (5주차)
+- 상용 API 서버(인증/인가·조회·집계), 데이터 무결성·멱등성 계층, SQS 큐잉 처리, 관리자 웹 대시보드·계정/키 관리 개발
+
+[Phase 3: 인프라·통합] Day 36–49 (7주차)
+- AWS 보안(WAF/Secrets/IAM)·중앙 로깅(CloudWatch)·큐잉 구성, CI/CD 파이프라인 구축, 스테이징/운영 환경 분리 및 통합
+
+[Phase 4: 검증·배포] Day 50–60
+- 스테이징 통합/부하 테스트, 보안 점검, 버그 픽스, 문서 최종화 후 운영 배포 및 인수인계
+
+■ 마일스톤 및 산출물
+- M1 (Day 14): API 규격서(Swagger)·AWS 인프라 설계도·DB ERD 확정
+- M2 (Day 35): API 서버 및 관리자 웹 개발 완료
+- M3 (Day 49): 스테이징 통합·CI/CD·테스트 통과
+- M4 (Day 60): 최종 운영 배포 / 산출물 — 소스 코드(Git 이력), Swagger API 명세, 관리자 웹 화면 설계서, AWS 구성도, DB ERD
+
+■ 미팅 시 협의 필요 사항
+- 현재 센서 데이터 DB 스키마 및 샘플 데이터 상세 공유
+- 상용 API 사용 주체(B2B 고객사) 인증 방식 및 사용량 정책
+- AWS 계정·리전·기존 인프라/보안 정책 확인
+- SOC·ISMS 대응 범위 및 요구 수준
+- 완료 후 월 단위 유지보수 범위·조건
+
+---
+
+<유사 프로젝트 진행 경험>
+
+▶ VC 펀드 관리 플랫폼 (B2B 금융 SaaS, 약 14개월)
+- 프로젝트 유형: 상용 API 서버 + 관리자 포탈 + AWS 인프라 + 보안 컴플라이언스
+- 핵심 기능: 200~300+ REST API 엔드포인트, 80+ 엔티티, 5계층 보안(DLP·GeoIP), 규제 보고 데이터 무결성
+- 유사점: 대규모 상용 API + 관리자 포탈 + AWS + 보안 컴플라이언스라는 본 건 핵심 요건과 최직접 일치
+- 기술 스택: NestJS, Next.js, MySQL, AWS
+
+▶ 전자결재 SaaS 플랫폼 (B2B 기업용 SaaS, 약 9주)
+- 프로젝트 유형: B2B 관리자 웹 + 권한(RBAC) + 다계층 보안
+- 핵심 기능: 120~150 API 엔드포인트, 34 엔티티, RBAC 7역할, 6계층 보안, 관리자 패널 50+ 페이지
+- 유사점: 운영용 관리자 웹 대시보드와 접근통제(RBAC)·보안 계층 설계 경험이 본 건 관리자 웹 요건과 직결, 동일 스택
+- 기술 스택: NestJS, Next.js, TypeScript, Docker
+
+▶ 시니어 케어 관리 플랫폼 (B2B SaaS, 약 6개월)
+- 프로젝트 유형: 멀티테넌트 데이터 관리 + AWS CDK 인프라
+- 핵심 기능: 140+ API 엔드포인트, 멀티테넌트, AWS CDK(IaC) 인프라, 중앙 로깅·배포 자동화
+- 유사점: AWS CDK 기반 인프라 코드화와 로깅·배포 자동화 경험이 본 건 AWS 보안·로깅·큐잉·CI/CD 요건에 부합
+- 기술 스택: NestJS, Next.js, AWS CDK, Docker
+
+---
+
+<사용 기술과 툴>
+
+▶ 개발 기술
+- 백엔드: NestJS, TypeScript, PostgreSQL, Swagger(OpenAPI)
+- 프론트엔드: Next.js, React, TypeScript
+- 인프라: AWS(ECS/RDS/SQS/CloudWatch/WAF/Secrets), AWS CDK(IaC), Docker
+- CI/CD: GitHub Actions (자동 빌드·테스트·배포)
+
+▶ 개발 도구 및 인프라
+- 버전 관리: GitHub
+- CI/CD: GitHub Actions
+- 클라우드: AWS
+- 컨테이너: Docker
+
+▶ 커뮤니케이션
+- 일일 진행 공유: Slack 또는 카카오톡
+- 주간 미팅: Zoom / Google Meet
+- 문서 공유: Notion 또는 Google Docs
+- 이슈 트래킹: GitHub Issues
+
+### 6-6. 관련 포트폴리오 추천
+1. VC 펀드 관리 플랫폼 (Series-B) — 상용 200~300+ API + AWS + 5계층 보안. 본 건과 최직접 일치 (★4.7)
+2. 전자결재 SaaS (EZ-Approve) — B2B 관리자 웹 + RBAC + 다계층 보안, 동일 스택 (★4.35)
+3. 시니어 케어 관리 플랫폼 (Harmony Link) — AWS CDK 인프라 + 로깅·배포 자동화 (★4.1)
